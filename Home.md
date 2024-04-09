@@ -114,11 +114,6 @@ Papers:
 
 - [ A roadmap for high-resolution satellite soil moisture applications – confronting product characteristics with user requirements]( https://doi.org/10.1016/j.rse.2020.112162)
 
-Companies: 
-
-https://eos.com/solutions/advanced-soil-moisture-analytics/
-
-
 ****
 ### Evaporation and evapotranspiration
 ****
@@ -141,10 +136,6 @@ Variables availables (accumulated from the beginning of the forecast time to the
 [OBSERVER: Evapotranspiration in the spotlight](https://www.copernicus.eu/en/news/news/observer-evapotranspiration-spotlight-how-copernicus-helps)
 
 The ESA’s [Sentinels for Evapotranspiration project](https://www.esa-sen4et.org/) (or Sen-ET for short) aimed to develop a methodology for estimating evapotranspiration at the scale of tens of meters, which would enable parcel-specific rates to be obtained. The trick is in combining optical and thermal data from two satellite missions from the Copernicus Sentinel family - Sentinel-2 and Sentinel-3. The sea and land surface temperature radiometer on Sentinel-3 acquires thermal images at a resolution of around 1 km on a daily basis. Sentinel-2 can, on the other hand, acquire images at a resolution of 10–20 m every three to five days thanks to its multispectral instrument. By using innovative machine learning data fusion, the companies involved in the Sen-ET project (Denmark’s DHI GRAS, Spain’s Institute of Agrifood Research and Technology (IRTA) and Denmark’s Sandholt) were able to create a tool to merge data from both missions to produce maps of evapotranspiration at a smooth 20 m resolution. The tool is available via an open source license.
-
-Companies:
-
-- SRK consulting: [The Application Of Satellite Remote Sensing In The Mining Sector](https://www.srk.com/en/publications/the-application-of-satellite-remote-sensing-in-the-mining-sector)
 
 ****
 ### Groundwater Monitoring
@@ -188,6 +179,7 @@ Variables availables:
 ### Water Companies:
 
 https://watereurope.eu/our-members/
+                                          
 https://www.greendelta.com/project/serene/ (water balance control capability, reduce water related risks, and increase water recycling)
 
 https://www.satimagingcorp.com/applications/natural-resources/remote-sensing-climatology/
@@ -200,9 +192,7 @@ Detects and maps shallow and deep aquifers invisible at ground level
 Scans entire countries in just a few weeks instead of years
 Uses powerful algorithms to deliver actionable water & climate insight
 
-https://asterra.io/
-
- detect leaks, assess pipes,  and locate moisture near major installations.
+https://asterra.io/ detect leaks, assess pipes,  and locate moisture near major installations.
 
 ASTERRA is the first technology capable of monitoring soil characteristics such as underground moisture over immense areas quickly, easily, continually. This is our expertise:
 
@@ -215,6 +205,13 @@ We gather data from low Earth orbit satellite systems. We revisit the same regio
 AI-Driven Insights
 A series of patented image & signal processing algorithms and AI models translate the raw data into visualizations of the location and concentration of soil phenomena.
 
+- SRK consulting: [The Application Of Satellite Remote Sensing In The Mining Sector](https://www.srk.com/en/publications/the-application-of-satellite-remote-sensing-in-the-mining-sector)
+
+- https://eos.com/industries/minerals-and-mining/ 
+
+Mining Pits: It is necessary to collect detailed information about the open pit mining market, such as climatic and environmental changes, and detection of illegal mining operations.
+
+Ground Subsidence Open Pit Performance Monitoring: It is necessary to have the ability to monitor mining production operations worldwide at 5 days cadence for purposes of commodities pricing.
 
 
 
