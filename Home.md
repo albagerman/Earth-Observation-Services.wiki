@@ -66,6 +66,15 @@ Water color can also be a variable of interest.
 - [Optical remote sensing of large-scale water pollution in Angola and DR Congo caused by the Catoca mine tailings spill](https://www.sciencedirect.com/science/article/pii/S1569843223000596)
 Sentinel-2 to track water pollution caused by tailings spill at Angolan diamond mine.
 
+Companies:
+
+- [WATERINSIGHT]( https://www.waterinsight.nl/)(Wageningen, Gelderland, The Netherlands):
+Water quality information products with optical in situ sensor and satellite data processing.
+Cyanobacteria monitoring systems. Operational water quality management.
+
+- [Green Delta - Serene](https://www.greendelta.com/project/serene/) (Berlin, Germany)
+The project foresees the upscaling of a water balance management system for mine sites, composed of remote sensing, Internet of Things (IoT) and data analytics. The combination of existing technologies with new ones developed during the project enables real time monitoring of water flows at mine sites, addressing water quality and quantity and the mine hydrogeological cycle.
+
 ****
 ### Water Temperature
 ****
@@ -114,6 +123,12 @@ Papers:
 
 - [ A roadmap for high-resolution satellite soil moisture applications – confronting product characteristics with user requirements]( https://doi.org/10.1016/j.rse.2020.112162)
 
+Companies:
+
+- [Satellite Imaging Corporation]( https://www.satimagingcorp.com/) is an official Value Added Reseller (VAR) of imaging and geospatial data products for: Satellogic, Planet, AT, SpaceWill. See [Soil Moisture and AI Water Management](https://www.satimagingcorp.com/applications/natural-resources/remote-sensing-climatology/)
+
+- [ASTERRA](https://asterra.io/) (Rosh Ha'ayin, HaMerkaz, Israel): PolSAR Data to detect leaks, assess pipes and locate moisture near major installations. Soil Moisture monitoring for mining.
+
 ****
 ### Evaporation and evapotranspiration
 ****
@@ -157,6 +172,10 @@ aquifers can be surveyed.
 - Proxy measurements: Soil moisture and evapotranspiration can be used as proxies to groundwater use in regions that have vegetation reliant on
 groundwater (e.g., arid regions, pumping/irrigation regions, and high-infiltration regions).
 
+Companies:
+
+- [RTI exploration - WATEX](https://www.rtiexploration.com/watex-tm-system.html) (Tarascon, Provence-Alpes-Cote d'Azur, France): The WATEX™ System invented in 2002 by Radar Technologies International (RTI) combines cutting-edge space technologies with the broad spectrum of geosciences: Detects and maps shallow and deep aquifers invisible at ground level. It is the perfect tool to launch and scale any groundwater development and groundwater management projects.
+
 ****
 ### Runoff
 ****
@@ -176,42 +195,261 @@ Variables availables:
 
 - Surface runoff (m) 
 
-### Water Companies:
+## Soil
 
-https://watereurope.eu/our-members/
+***
+### Land Surface Temperature 
+***
+
+This variable can be used for many applications in the mining related sector. It is associated to soil type and soil moisture, especially if we use amplitude (day pass - night pass). It is also associated to land cover change and disturbance, to the detection of exposed soil, etc.
+
+[Land Surface Temperature 2010-2021 (raster 5 km), global, hourly – version 1](https://land.copernicus.eu/en/products/temperature-and-reflectance/hourly-land-surface-temperature-global-v1-0-5km): Provides hourly land surface temperature from geostationary sensors observations. The data are available at global scale in the spatial resolution of about 5km and covers the period from July 2010 to January 2021. Imagers on-board geostationary satellites.
+
+[MODIS Land Surface Temperature and Emissivity (MOD11)](https://modis.gsfc.nasa.gov/data/dataprod/mod11.php): MODIS LST (1km daily) to see moisture content (thermal amplitude day pass - night pass).
+
+[Landsat Collection 2 Surface Temperature | U.S. Geological Survey](https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature). Landsat LST at 100m with revisit 8 to 16 days.
+
+[Planet Land Surface Temperature Product](https://assets.planet.com/docs/Planet_Land_Surface_Temperature_Product_specifications.pdf) Planet’s LST product provides near real-time measurements twice a day at 1:30 and 13:30 solar local time and at spatial resolutions of 100 m and 1000 m. It is unhindered by clouds and it is vailable since 2002 at 1km resolution, and since 2017 at 100m resolution. It uses AMSR-E (Aqua satellite) passive-microwave radiometer system and AMSR-2 multi-frequency microwave radiometer is onboard the GCOM-W1 satellite (JAXA). The retrieval algorithm of the 100m resolution product uses additional information from optical data from Sentinel-2 (NIR, SWIR). [Accesible in Sentinel Hub](https://custom-scripts.sentinel-hub.com/custom-scripts/planetary-variables/land-surface-temperature/)
+
+[Land Surface Temperature derived from NOAA-AVHRR](https://data.europa.eu/data/datasets/b673f41b-d934-49e4-af6b-44bbdf164367?locale=en): spatial resolution of 1.1 km. Within 24 hours of acquiring data from the satellite, day-time and night-time LSTs are calculated. For the daily day-time LST maps, the compositing criterion for the three day-time passes is maximum NDVI value and for daily night-time LST maps, the criterion is the maximum night-time LST value of the three night-time passes. Weekly and monthly day-time or night-time LST composite products are also produced by averaging daily day-time or daily night-time LST values, respectively. Download from [EOWEB Geoportal ](https://sso.eoc.dlr.de/eoc/auth/login?service=https%3A%2F%2Feoweb.dlr.de%2Fegp%2Flogin%2Fcas)
+
+Papers:
+
+- [A novel index combining temperature and vegetation conditions for monitoring surface mining disturbance using Landsat time series]( https://doi.org/10.1016/j.catena.2023.107235). Mine Landscape reclamation index using temporal series of Landsat NDVI and LST to identify periods of damage and reclamation if coalfields.
+
+***
+### Land use/cover 
+***
+
+This can be used to see the previous cover before the mining, during to monitor the extent and the cover affected and after for recover monitoring.
+
+[Land Cover 2019 (raster 100 m), global, yearly – version 3](https://land.copernicus.eu/en/products/global-dynamic-land-cover/copernicus-global-land-service-land-cover-100m-collection-3-epoch-2019-globe): Provides at global level spatial information on different types (classes) of physical coverage of the Earth's surface, e.g. forests, grasslands, croplands, lakes, wetlands for the 2019 base year. The data are updated annually and are available for the 2015-2019 years. Sensor PROBA-V, spataial resolution of 100 m. 23 classes: six types closed forest, six types open forest, Shrub, Herbaceous vegetation, Herbaceous wetland, Moss and lichen, Bare / sparse vegetation, Cultivated and managed vegetation (cropland), Urban / Built-up, Snow and Ice, Permanent inland water bodies, Missing data, Open sea. Also Forest type layer is available, where type of forest for all pixels where forest cover fraction exceeds 1% is classified in Six types: Evergreen, needle leaf forest (ENF), Evergreen, broad leaf forest (EBF), Deciduous, needle leaf forest (DNF), Deciduous, broad leaf forest (DBF), Mixed, Unknown / Other.
+
+[CORINE Land Cover 2018 (vector/raster 100 m), Europe, 6-yearly](https://land.copernicus.eu/en/products/corine-land-cover/clc2018): Provides pan-European CORINE Land Cover inventory for 44 thematic classes for the 2018 reference year. The dataset has a Minimum Mapping Unit (MMU) of 25 hectares (ha) for areal phenomena and a Minimum Mapping Width (MMW) of 100 m for linear phenomena and is available as vector and as 100 m raster data. Sentinel 1 and 2.
+
+[Land cover (Global - 10m - 2020) - ESA WorldCover]( https://esa-worldcover.org/en/data-access ): The European Space Agency (ESA) WorldCover 10 m 2020 product provides a global land cover map for 2020 at 10 m resolution based on Sentinel-1 and Sentinel-2 data. The WorldCover product comes with 11 land cover classes. The WorldCover 2020 v100 product is developed by a consortium lead by VITO Remote Sensing together with partners Brockmann Consult, CS SI, Gamma Remote Sensing AG, IIASA and Wageningen University.
+
+[High-resolution annual continental European land use / land cover data since 2000]( https://opengeohub.org/datasets/high-resolution-annual-continental-european-land-use-land-cover-data-since-2000/): Annual land cover mapping for continental Europe based on Ensemble Machine Learning (EML), samples obtained from LUCAS (Land Use and Coverage Area frame Survey) and CLC (CORINE Land Cover) Maps, and several harmonized raster layers (e.g. [GLAD Landsat ARD](http://www.mdpi.com/2072-4292/12/3/426) imagery and [Continental EU DTM](http://zenodo.org/record/4483227)). The EML predicted the dominant land cover, probabilities and uncertainties for 33 classes compatible with CLC over 20 years (2000–2019). [Access data]( https://zenodo.org/records/4725429).
+
+[New Copernicus Global Land Cover and Tropical Forest Mapping and Monitoring service](https://www.sinergise.com/en/news/beginning-copernicus-global-land-cover-and-tropical-forest-mapping-and-monitoring-service): The European Commission's Joint Research Centre (JRC) and a VITO-led consortium signed a four-year framework contract to implement the new LCFM to continue and enhance the 100m Copernicus Global Land Cover layers and provide a dynamic global land cover service at 10m resolution for the years 2020-2026. 
+
+***
+### Vegetation monitoring
+***
+
+[Copernicus Vegetation Products](https://land.copernicus.eu/en/products/vegetation)
+
+This product is useful for continuous monitoring of deforestation or vegetation cover and health:
+
+[Normalised Difference Vegetation Index 2016-present (raster 10 m), Europe, daily](https://land.copernicus.eu/en/products/vegetation/high-resolution-normalised-difference-vegetation-index): Describes the difference between visible and near infrared reflectance of vegetation cover. Daily updates of Normalised Difference Vegetation Index are provided at pan-European level and in near real time. The data are available at 10 m x 10 m spatial resolution with the temporal extent from October 2016 to present. Sentinel 2. [DATA VIEWER](https://land.copernicus.eu/en/map-viewer?dataset=d45d391b2b244a3e99b58f6fb1d8e8c3)
+
+These products are more useful for characterizing the vegetation previous, during and after the mining activity:
+
+[Leaf Area Index 2016-present (raster 10 m), Europe, daily](https://land.copernicus.eu/en/products/vegetation/high-resolution-leaf-area-index): Defined as half of the total area of green elements of the canopy per unit horizontal ground area daily updates of Leaf Area Index are provided at pan-European level and in near real time. The data are available at 10 m x 10 m spatial resolution with the temporal extent from October 2016 to present. This can be related to vegetation types (Biodiversity).
+
+[Forest Type 2018 (raster 10 m and 100 m), Europe, 3-yearly](https://land.copernicus.eu/en/products/high-resolution-layer-forest-type/forest-type-2018): Provides at pan-European level in the spatial resolution of 10 m and 100 m a forest classification for three thematic classes (all non-forest areas / broadleaved forest / coniferous forest) with the agricultural/urban trees removed for the 2018 reference year. Sentinel-2A/2B.
+
+[Tree Cover Density 2018 (raster 10 m and 100 m), Europe, 3-yearly](https://land.copernicus.eu/en/products/high-resolution-layer-tree-cover-density/tree-cover-density-2018): Provides at pan-European level in the spatial resolution of 10 m and 100 m the level of tree cover density in a range from 0% to 100% for the 2018 reference year. Sentinel-2A/2B.
+
+[Small Woody Features 2018 (vector/raster 5 m and 100 m), Europe, 3-yearly](https://land.copernicus.eu/en/products/high-resolution-layer-small-woody-features/small-woody-features-2018): Provides at pan-European level information on information on linear structures such as hedgerows, as well as patches of woody features for the 2018 reference year. The data are available in vector format and as 5 m and aggregated 100 m raster files. Sensor: Pleiades 1A/1B, SuperView-1, KOMPSAT-3/3A, PlanetScope.
+
+Papers:
+
+- [Analysis of Post-Mining Vegetation Development Using Remote Sensing and Spatial Regression Approach: A Case Study of Former Babina Mine (Western Poland)](https://doi.org/10.3390/rs15030719): The research was carried out in an area of the former opencast and underground lignite mine, located in Western Poland, using Landsat TM/ETM+/OLI derived vegetation indices (NDVI, NDII, MTVI2) and GIS-based spatial regression. The results indicate a general improvement in flora condition, especially in the vicinity of post-mining waste heaps and former opencast excavations, with the exception of the northwestern part of the former mining field where the values of all of the analyzed vegetation indices have decreased.
+
+***
+### Exposed rock detection
+***
+
+LST, classification, NDVI
+
+***
+### Soil attributes
+***
+
+Review of the use of remote sensing for mapping soil properties and characteristics
+[The use of remote sensing in soil and terrain mapping—A review](https://www.sciencedirect.com/science/article/pii/S0016706110003976?casa_token=g5D0apw_LvgAAAAA:BHyMdXItM62COY7GQaEjrI4jlGKcKv6niXZ7LdCaa_wAOTY6oTj1BZAh86If2PVZPv4F1N6u-H0)
+
+Carbonate: Remote sensing Calcite index. Yoshiki et al. (2002)
+
+Soil salinity: Remote sensing characterization by salt scalds, halophytic vegetation. Bell et al. (2001)	
+               Remote sensing Salinity index. Taylor et al. (1996)	
+               Normalized salinity index. Jabbar and Chen (2008)	
+
+Soil iron content:Remote sensing Principal component analyses. Xu et al. (2004)	
+
+Soil organic carbon (SOC): Remote sensing SOC indices. Bartholomeus et al. (2008)	
+
+Soil moisture: Remote sensing Soil water index	Wagner et al. (2007).	
+
+Clay/sand fraction – texture: Merged radar and spectral data. Singhroy et al. (2003)	
+	                      Band ratios from ASTER data. Apan et al. (2002)
+                              SWIR clay index. Breunig et al. (2008)
+
+Mineralogy: Remote sensing Quartz index, Carbonate index, Mafic index in TIR. Ninomiya et al. (2005)
+            Spectral angle mapper. Kruse et al. (1993)	
+
+[Multi-temporal satellite images on topsoil attribute quantification and the relationship with soil classes and geology](https://www.mdpi.com/2072-4292/10/10/1571)
+
+Design of BSCI
+
+A composite image was constructed, adapted from Dematê et al. [ 18 ], which operated an algorithm in R program language [42]. The algorithm requires the bare soil mask image and the MID-Infrared index image as input files. The lowest value of the MID-Infrared index was established to standardize the multi-temporal occurrences of bare soil for the same pixel. This algorithm selected the pixel of lowest MID-Infrared index value from all possible occurrences for a given pixel to finally create the BSCI. (It uses NDVI and SWIR 1 and 2 of Landsat)
+ 
+Bare Soil Composite Image Related to Soil and Geology
+
+The variations in the BSCI are represented by the false color composition (R-TM5, G-TM4, B-TM3) (Figure 7), and are mostly related to clay proportions, soil color, and mineralogy (e.g., oxides, kaolinite, and quartz). The RGB values vary from 0 to 255, whereby low values (low reflectance) generate darker
+colors that indicate higher amounts of clay and oxides. Lighter shades indicate sandy soils, which have higher reflectance due to lower clay and iron oxide content. Clearly, the BSCI variations represented by false color compositions are extremely important because they enable quick assessment of soil texture and mineral distribution across the study site.
+
+***
+### Soil erosion
+***
+
+soil erosion. slopes (DEM)
+Is there a high potential for erosion and sedimentation, such as excavated slopes, soil stockpiles or constructed facilities within the floodplain?
+
+***
+### Soil contamination
+***
+
+Papers:
+
+- [Satellite Imagery for Monitoring and Mapping Soil Chromium Pollution in a Mine Waste Dump](https://www.mdpi.com/2072-4292/13/7/1277/pdf)
+
+As an alternative to traditional sampling and chemical analysis methods, the capability of proximal and remote sensing techniques was investigated in this study to predict Chromium (Cr) concentration in 120 soil samples collected from a dumpsite in Sarcheshmeh copper mine, Iran. The samples’ mineralogy and Cr concentration were determined and were then subjected to laboratory reflectance spectroscopy in the range of Visible–Near Infrared–Shortwave Infrared (VNIR–SWIR: 350–2500 nm). The raw spectra were pre-processed using Savitzky-Golay First-Derivative (SG-FD) and Savitzky-Golay Second-Derivative (SG-SD) algorithms. The important wavelengths were determined using Partial Least Squares Regression (PLSR) coefficients and Genetic Algorithm (GA). Artificial Neural Networks (ANN), Stepwise Multiple Linear Regression (SMLR) and PLSR data mining methods were applied to the selected spectral variables to assess Cr concentration. The developed models were then applied to the selected bands of Aster, Hyperion, Sentinel-2A, and Landsat 8-OLI satellite images of the area. Afterwards, rasters obtained from the best prediction model were segmented using a binary fitness function. According to the outputs of the laboratory reflectance spectroscopy, the highest prediction accuracy was obtained using ANN applied to the SD pre-processed spectra with R2 = 0.91, RMSE = 8.73 mg/kg and RPD = 2.76. SD-ANN also showed an acceptable performance on mapping the spatial distribution of Cr using the ordinary kriging technique. Using satellite images, SD-SMLR provided the best prediction models with R2 values of 0.61 and 0.53 for Hyperion and Sentinel-2A, respectively.
+
+- [Monitoring of selected soil contaminants using proximal and remote sensing techniques: Background, state-of-the-art and future perspectives](https://doi.org/10.1080/10643389.2018.1447717)
+
+Kemper and Sommer[125] used the HyMap (hyperespectral airborne) sensor with the aim of the extent of PTE contamination assessment in the dam of a mine tailings pond in Aznalcollar, Spain. They successfully measured the concentrations of As, Cd, Cu, Fe, Hg, Pb, S, Sb, and Zn. Using the unmixing technique of HyMap data also made the recognition of oxidation and associated acidification possible.
+
+Swayze et al.[47] employed the AVIRIS airborne hyperspectral data to identify acid mine drainage sources at the California Gulch Superfund Site. They indicated that the contaminants were possible to be detected via Fe-bearing secondary minerals, which are spectrally unique. Fischer and Busch[126] used the HyMap data for an indirect assessment (using vegetation data as reference) of acid mine drainage and the pH range in coal mines and confirmed that semiquantified surface pH could be effectively obtained.
+
+Van der Werff and Van der Meer[142] stated that Sentinel-2 brings us information on soil attributes, together with iron oxide (which has good correlation with PTEs) that previous multispectral missions could not. To the best of our knowledge, the Sentinel-2 actual data has not yet been commonly used to analyze and predict soil properties, including soil contamination.
+
+The main difficulty in soil remote sensing is the presence of vegetation. The evaluation of extracted soil spectral information from satellite images is related to the bare soil availability. Additionally, Li et al.[167] and Solon et al.[168] investigated the relationship between soil characteristics and vegetation through satellite remote sensing, suggesting that these two elements are closely related. Thus, using vegetation as bioindicators of soil condition can be a solution in vegetated areas.[43] Roelofsen et al.[44] stated that deriving the soil conditions through their impact on the natural vegetation is an efficient alternative.
+
+- [Application of hyperspectral remote sensing for environment monitoring in mining areas | Environmental Earth Sciences](https://link.springer.com/article/10.1007/s12665-011-1112-y)
+
+Based on the analysis of the spectral features of the vegetation spectrums in the mining areas, two vegetation indices are introduced: VII and WDI. They are applied on HyMap and Hyperion hyperspectral data to monitor the vegetation growth condition and its growing environment in the Mount Lyell mining area and Dexing copper mine. Thus, the polluted environment caused by mining could be analyzed. The results showed that VII can effectively reflect the vegetation growth condition in mining areas and is more sensitive than NDVI to the vegetation growth condition. Unlike other vegetation indices, VII mainly reflects the inferiority or environmental stress of plants. VII value is high for vegetation growing on barren soil. Besides, VII can indirectly reflect the polluted environment in the vegetation areas. WDI can effectively identify the bare iron ore area and the vegetation area contaminated by iron ore, which can be used for direct extraction of polluted regions in mining areas. These two vegetation indices derived from the hyperspectral remote sensing data can be used to monitor the vegetation coerce effect and growing environment. 
+
+***
+### Soil stability (LiDAR)
+***
+
+
+***
+### Subsidence (InSAR)
+***
+
+Companies:
+
+- https://descarteslabs.com/products/deformation
+
+
+
+
                                           
-https://www.greendelta.com/project/serene/ (water balance control capability, reduce water related risks, and increase water recycling)
 
-https://www.satimagingcorp.com/applications/natural-resources/remote-sensing-climatology/
-Soil Moisture and AI Water Management
 
-https://www.rtiexploration.com/watex-tm-system.html
-The WATEX™ System invented in 2002 by Radar Technologies International (RTI) combines cutting-edge space technologies with the broad spectrum of geosciences:
 
-Detects and maps shallow and deep aquifers invisible at ground level
-Scans entire countries in just a few weeks instead of years
-Uses powerful algorithms to deliver actionable water & climate insight
 
-https://asterra.io/ detect leaks, assess pipes,  and locate moisture near major installations.
 
-ASTERRA is the first technology capable of monitoring soil characteristics such as underground moisture over immense areas quickly, easily, continually. This is our expertise:
 
-PolSAR Data
-PolSAR, or polarimetric synthetic aperture radar, carried on a wavelength that can provide subsurface data on soil characteristics.
 
-Satellite-Based
-We gather data from low Earth orbit satellite systems. We revisit the same regions every few days or weeks as needed to monitor vast expanses.
 
-AI-Driven Insights
-A series of patented image & signal processing algorithms and AI models translate the raw data into visualizations of the location and concentration of soil phenomena.
 
-- SRK consulting: [The Application Of Satellite Remote Sensing In The Mining Sector](https://www.srk.com/en/publications/the-application-of-satellite-remote-sensing-in-the-mining-sector)
 
-- https://eos.com/industries/minerals-and-mining/ 
 
-Mining Pits: It is necessary to collect detailed information about the open pit mining market, such as climatic and environmental changes, and detection of illegal mining operations.
 
-Ground Subsidence Open Pit Performance Monitoring: It is necessary to have the ability to monitor mining production operations worldwide at 5 days cadence for purposes of commodities pricing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
