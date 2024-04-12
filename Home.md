@@ -345,6 +345,15 @@ Companies:
 - https://descarteslabs.com/products/deformation
 
 
+## AIR
+
+Applications:
+
+- Emissions monitoring.
+
+Sentinel 5
+
+emissions monitoring
 
 
                                           
