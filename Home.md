@@ -340,6 +340,35 @@ Based on the analysis of the spectral features of the vegetation spectrums in th
 ### Subsidence (InSAR)
 ***
 
+Applications:
+
+- To monitor movement on structures.
+- To detect sinking due to extraction.
+
+Products:
+
+[European Ground Motion Service](https://land.copernicus.eu/en/products/european-ground-motion-service)
+
+The EGMS distributes [three levels of products](https://land.copernicus.eu/en/technical-library/egms-product-description-document/@@download/file) updated annually:
+
+[Basic](https://land.copernicus.eu/en/products/european-ground-motion-service/egms-basic). Line of sight velocity maps in ascending and descending orbits with annotated geolocalisation and quality measures per measurement point. Basic products are referred to a local reference point.
+[Calibrated](https://land.copernicus.eu/en/products/european-ground-motion-service/egms-calibrated). Line of sight velocity maps in ascending and descending orbits referenced to a model derived from global navigation satellite systems time-series data. Calibrated products are absolute, being no longer relative to a local reference point.
+[Ortho](https://land.copernicus.eu/en/products/european-ground-motion-service/egms-ortho). Components of motion (horizontal and vertical) anchored to the reference geodetic model. Ortho products are resampled to a 100 m grid.
+In addition, EGMS delivers to users the 50 by 50 km gridded velocity model used to calibrate the Basic product.
+
+The EGMS first update covered the period 2015-2021. From the second update onwards, the EGMS update strategy follows a five years moving window approach, so that the current update covers the period 2018-2022. The next update will cover the period 2019-2023 and so on. Users can visualise and download the latest EGMS release on the [Explorer](https://egms.land.copernicus.eu/). Additionally, the previous data version is also available, but only for download.
+
+- [Product Description Document](https://land.copernicus.eu/en/technical-library/egms-product-description-document/@@download/file)
+
+Papers:
+
+- [Caracterización de dinámicas hidrogeológicas en zonas de explotación minera de litio a partir del uso de productos satelitales](https://www.researchgate.net/profile/Anabella-Ferral/publication/353893153_Caracterizacion_de_dinamicas_hidrogeologicas_en_zonas_de_explotacion_minera_de_litio_a_partir_del_uso_de_productos_satelitales/links/628257434c05cb0540aa7a97/Caracterizacion-de-dinamicas-hidrogeologicas-en-zonas-de-explotacion-minera-de-litio-a-partir-del-uso-de-productos-satelitales.pdf)
+
+Acces to raw Sentinel 1 images can be process to obtain better resolution (60 m).  
+The actual accuracy for interferometric deformation series is usually not better than 5 to 8 mm per year.
+
+
+
 Companies:
 
 - https://descarteslabs.com/products/deformation
@@ -351,114 +380,30 @@ Applications:
 
 - Emissions monitoring.
 
-Sentinel 5
-
+Applications:
 emissions monitoring
-
-
-                                          
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Coal mining
+particulate matter from “exposed mine disturbance areas,” which includes mine tailings, tailings ponds, and waste rock.
+methane emissions observatory to monitor oil and gas emissions
+
+Products:
+
+ Level-2 products are to be supplied within three hours after sensing. This 'near real-time' (NRT) service delivers products for ozone, sulphur dioxide, nitrogen dioxide, formaldehyde and carbon monoxide, vertical profiles of ozone as well as cloud/aerosol distributions.
+
+
+Sentinel-5/UVNS Level-2 products | Parameter(s) 
+O3 | Ozone (O3) total column, tropospheric column, stratospheric vertical profile 
+NO2 | Nitrogen dioxide (NO2) total column, tropospheric column 
+SO2 | Sulfur dioxide (SO2) total column, layer height (TBC) 
+HCHO | Formaldehyde (HCHO) total column 
+CHOCHO | Glyoxal (CHOCHO) total column 
+CH4 | Methane (CH4) total column 
+CO | Carbon monoxide (CO) total column 
+Aerosol | Aerosol UV absorption index, layer height, optical depth (TBC) 
+UV | UV spectrally resolved irradiance at surface, UV index 
+                                  
+At nadir resolution 7 x 7km
+
+[Copernicus Sentinel-5P Mapping Portal](https://maps.s5p-pal.com/no2-tropospheric/)
 
 
