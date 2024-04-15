@@ -45,6 +45,22 @@ Time coverage: 1984-2021
 ### Water Level
 ****
 
+Applciations:
+
+- Measure water level in pounds 
+- Monitor water usage 
+
+
+Products:
+
+Sentinel 3
+Sentinel 6
+
+
+Validation:
+
+https://sentinel.esa.int/web/success-stories/-/assuring-quality-for-copernicus-sentinel-3-altimetry-data-of-inland-water
+
 Copernicus Sentinel-3 was found to provide remarkably accurate measurements, with a root mean square error of only 5 cm for the latest Sentinel-3 [hydrology data products](https://sentinels.copernicus.eu/web/sentinel/-/copernicus-sentinel-3-stm-land-thematic-products-operationa-release-of-pilot-data-set/1.6).
 
 ****
