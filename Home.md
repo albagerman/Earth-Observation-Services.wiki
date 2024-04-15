@@ -45,7 +45,9 @@ Time coverage: 1984-2021
 ### Water Level
 ****
 
-Applciations:
+It is more for scientific and research applications.
+
+Applications:
 
 - Measure water level in pounds 
 - Monitor water usage 
@@ -54,14 +56,35 @@ Applciations:
 Products:
 
 Sentinel 3
-Sentinel 6
 
+
+[Sentinel-3 SRAL Level 2](https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel3.html#sentinel-3-sral-level-2)
+
+The [Sentinel-3 SRAL Level-2](https://sentinels.copernicus.eu/web/sentinel/user-guides/sentinel-3-altimetry/processing-levels/level-2) product is a higher-level processed product that contains more detailed and refined geophysical parameters suitable for scientific and research applications. It contains advanced geophysical parameters such as sea surface height, significant wave height, and wind speed, that are derived from the SRAL Level-1 products using advanced processing algorithms and quality control procedures.
+
+[HYDROCOASTAL Product](https://www.satoc.eu/projects/hydrocoastal/)
+
+HYDROCOASTAL is a project funded by [ESA](https://eo4society.esa.int/) to maximise exploitation of SAR and SARin altimeter measurements in the coastal zone and inland waters, by evaluating and implementing new approaches to process SAR and SARin data from CryoSat-2, and SAR altimeter data from Sentinel-3A and Sentinel-3B.
+The Final HYDROCOASTAL Product is now freely available on request. It contains L2 outputs from the different candidate algorithms over 25 regions, L3 water level and L4 River Discharge time series for nineteen inland water regions.
 
 Validation:
 
 https://sentinel.esa.int/web/success-stories/-/assuring-quality-for-copernicus-sentinel-3-altimetry-data-of-inland-water
 
 Copernicus Sentinel-3 was found to provide remarkably accurate measurements, with a root mean square error of only 5 cm for the latest Sentinel-3 [hydrology data products](https://sentinels.copernicus.eu/web/sentinel/-/copernicus-sentinel-3-stm-land-thematic-products-operationa-release-of-pilot-data-set/1.6).
+
+Papers:
+
+- [Examining the performance of the Sentinel-3 coastal altimetry in the Baltic Sea using a regional high-resolution geoid model](https://ieeexplore.ieee.org/abstract/document/8453692/)
+
+The Sentinel-3 data quality assessment yielded the root mean square error of 70 mm with respect to the TG+HDM derived SSH. The near-zero mean of discrepancies shows that there is no significant systematic bias between the land-bound geodetic infrastructure and Sentinel-3 SSH data. This accuracy is within the range aimed for modern marine geoid modelling (i.e. 5 cm).  
+
+The SAR mode sharpens the signal over the conventionally formed footprint, squeezing it into rectangular area with 300 m width in the along-track direction
+
+Sentinel-3A payload Ku/C SRAL altimeter operates always in SAR mode using LRM mode only as a backup. Its repetitive, sun synchronous orbit provides data on a track every 27 days (which will reach 13.5 days repeat cycle with Sentinel-3B). 
+
+Sentinel 6
+
 
 ****
 ### Water quality
