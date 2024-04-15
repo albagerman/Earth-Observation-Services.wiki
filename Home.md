@@ -40,6 +40,13 @@ Time coverage: 1984-2021
 
 - [Data User Guide](https://storage.cloud.google.com/global-surface-water/downloads_ancillary/DataUsersGuidev2021.pdf)
 
+
+****
+### Water Level
+****
+
+Copernicus Sentinel-3 was found to provide remarkably accurate measurements, with a root mean square error of only 5 cm for the latest Sentinel-3 [hydrology data products](https://sentinels.copernicus.eu/web/sentinel/-/copernicus-sentinel-3-stm-land-thematic-products-operationa-release-of-pilot-data-set/1.6).
+
 ****
 ### Water quality
 ****
@@ -382,13 +389,23 @@ Applications:
 
 Applications:
 emissions monitoring
-Coal mining
+
 particulate matter from “exposed mine disturbance areas,” which includes mine tailings, tailings ponds, and waste rock.
 methane emissions observatory to monitor oil and gas emissions
+Coal mining
+https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/Methane_detected_over_Poland_s_coal_mines
+
+satellite datasets allow estimation of cement industry major air pollutants such as particulate matter (PM), sulfur dioxide (SO2), nitrogen dioxide (NO2), carbon dioxide (CO2), and volatile organic compounds (VOCs) using regression models, artificial neural network-based models, machine learning models, and the tropospheric NO2 vertical column density (VCD) retrieval algorithm.
+
 
 Products:
 
- Level-2 products are to be supplied within three hours after sensing. This 'near real-time' (NRT) service delivers products for ozone, sulphur dioxide, nitrogen dioxide, formaldehyde and carbon monoxide, vertical profiles of ozone as well as cloud/aerosol distributions.
+https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-5p
+
+The primary goal of TROPOMI is to provide daily global observations of key atmospheric constituents related to monitoring and forecasting air quality, the ozone layer, and climate change.
+Level 2 data provide total columns of ozone, sulfur dioxide, nitrogen dioxide, carbon monoxide, formaldehyde, tropospheric columns of ozone, vertical profiles of ozone and cloud & aerosol information.
+Level 2 data has been available since April 2018. These measurements are used to improve air quality forecasts and monitor the concentrations of atmospheric constituents.
+Level-2 products are to be supplied within three hours after sensing. This 'near real-time' (NRT) service delivers products for ozone, sulphur dioxide, nitrogen dioxide, formaldehyde and carbon monoxide, vertical profiles of ozone as well as cloud/aerosol distributions.
 
 
 Sentinel-5/UVNS Level-2 products | Parameter(s) 
@@ -402,8 +419,17 @@ CO | Carbon monoxide (CO) total column
 Aerosol | Aerosol UV absorption index, layer height, optical depth (TBC) 
 UV | UV spectrally resolved irradiance at surface, UV index 
                                   
-At nadir resolution 7 x 7km
+Measurements are provided in parts per billion (ppb) with a spatial resolution of 7 km x 3.5 km.
+
+Spatial resolution: 7.0 x 7.0 Km (across x along track), at beginning of mission
+7.0 x 5.5 Km (across x along track), since 6 August 2019
+
+Web Access to visualize data:
 
 [Copernicus Sentinel-5P Mapping Portal](https://maps.s5p-pal.com/no2-tropospheric/)
+[EO Browser](http://apps.sentinel-hub.com/eo-browser/)
+https://dataspace.copernicus.eu/browser/
+Papers:
 
-
+- [Daily detection and quantification of methane leaks using Sentinel-3: a tiered satellite observation approach with Sentinel-2 and Sentinel-5p](https://www.sciencedirect.com/science/article/pii/S0034425723002675)
+- [Big geospatial data analysis for Canada’s Air Pollutant Emissions Inventory (APEI): using google earth engine to estimate particulate matter from exposed mine disturbance areas](https://doi.org/10.1080/15481603.2019.1695407)
