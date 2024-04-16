@@ -55,6 +55,23 @@ Applications:
 
 Products:
 
+[Lake Water Level 1992-present (vector), global, Near Real Time – version 2](https://land.copernicus.eu/en/products/water-bodies/water-level-lakes-near-real-time-v2.0)
+
+Defined as the height, in meters above the geoid, of the reflecting surface of continental water bodies. It is observed by space radar altimeters 
+
+Only water bodies located along the satellite's ground tracks can be monitored, with a quality of measurement that not only depends of the size of the water body, but also on the reflecting targets in its surroundings such as topography or vegetation. Water Level is computed as time series over lakes and at the intersections of rivers and the satellite ground tracks.
+
+Lake time series quality is also assessed using both absolute (comparisons within the product) and relative (comparison to other satellite and in situ products) validation metrics. Correlation coefficients with both external altimetry datasets are very high (>0.9 most of the time). The RMS is of the order of 10-20 cm for most lakes. We nevertheless point out that absolute reference can be questioned on some lakes either in the C-GLOPS or the comparison datasets. Comparisons to In-Situ datasets present very high correlation coefficients (> 0.9) and u-RMSE with a median value of 13cm over 69 altimetric / in-situ timeseries comparisons.
+
+https://land.copernicus.eu/en/technical-library/product-user-manual-near-real-time-water-level-lakes-and-rivers-v2.0/@@download/file
+
+Lakes area: - Target = 1 km x 1 km ▪ Rivers width:  - Threshold = 500 m - Target = 100 m 
+A monthly composite of the product shall be distributed ▪ A 10-day composite of the product shall be distributed ▪ A daily product should be distributed (especially for rivers) 
+Accuracy: 
+15 to 20 cm for high water  
+10 to 15 cm for low water (highest and lowest third in the levels in the timeseries) 
+
+
 Sentinel 3
 
 https://sentiwiki.copernicus.eu/web/altimetry-products
@@ -487,3 +504,16 @@ Papers:
 
 - [Daily detection and quantification of methane leaks using Sentinel-3: a tiered satellite observation approach with Sentinel-2 and Sentinel-5p](https://www.sciencedirect.com/science/article/pii/S0034425723002675)
 - [Big geospatial data analysis for Canada’s Air Pollutant Emissions Inventory (APEI): using google earth engine to estimate particulate matter from exposed mine disturbance areas](https://doi.org/10.1080/15481603.2019.1695407)
+
+CAMS
+
+[European air quality hourly forecast of regulated air pollutants](https://atmosphere.copernicus.eu/charts/packages/cams_air_quality/products/europe-air-quality-forecast-regulated?base_time=202404150000&layer_name=composition_europe_pm10_forecast_surface&level=key_0&originating_centre=85_2&projection=opencharts_europe&valid_time=202404150000)
+
+- Ozone
+- Nitrogen dioxide
+- PM 10
+- PM 2.5
+- Carbon monoxide
+- Sulphur dioxide
+
+
