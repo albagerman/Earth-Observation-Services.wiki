@@ -89,8 +89,7 @@ https://sentiwiki.copernicus.eu/web/altimetry-products
 
 The Sentinel-3 STM Hydrology Thematic Products (SR_2_LAN_HY[3](https://sentiwiki.copernicus.eu/web/altimetry-products#3%3A-Valid-only-for-Land-products-with-BC-005%2C-operational-after-October-2023)) contain surface topography estimations of lakes and rivers.
 
-
-Muy dificl acceder a los datos
+Difficuties in accesing the data.
 
 
 https://sentinels.copernicus.eu/documents/247904/1848151/Sentinel-3_Altimetry_Data_Access_and_Products.pdf
@@ -119,6 +118,19 @@ The Sentinel-3 data quality assessment yielded the root mean square error of 70 
 The SAR mode sharpens the signal over the conventionally formed footprint, squeezing it into rectangular area with 300 m width in the along-track direction
 
 Sentinel-3A payload Ku/C SRAL altimeter operates always in SAR mode using LRM mode only as a backup. Its repetitive, sun synchronous orbit provides data on a track every 27 days (which will reach 13.5 days repeat cycle with Sentinel-3B). 
+
+Companies:
+
+[wataspace](https://business.esa.int/projects/wataspace)
+
+Satellite images from different sensors (Sentinel-1, 2 and 3) have been used in order to enrich the information content and improve the update frequency. At the same time, meteorological data have been collected to provide valuable ancillary information to be later used in prediction mode. Then, tailored machine learning algorithms and physical models have been calibrated against historical water observations to estimate water discharge in rivers and water level in reservoirs.
+
+(https://business.esa.int/news/harnessing-space-technology-to-manage-water-levels-remote-areas)
+
+WatAspace technology uses three different sets of satellite data to create a unique picture of the status of a waterbody: radar altimeters provide a direct measurement of water level in rivers or reservoirs, optical sensors provide multi-band images containing different information about the water extent and shape of the water body, and Synthetic Aperture Radars provide images in which water bodies can be easily identified in dry areas. 
+
+(https://waterjade.com/en/homepage/)
+
 
 Sentinel 6
 
