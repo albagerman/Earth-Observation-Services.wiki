@@ -65,8 +65,15 @@ Lake time series quality is also assessed using both absolute (comparisons withi
 
 https://land.copernicus.eu/en/technical-library/product-user-manual-near-real-time-water-level-lakes-and-rivers-v2.0/@@download/file
 
-Lakes area: - Target = 1 km x 1 km ▪ Rivers width:  - Threshold = 500 m - Target = 100 m 
-A monthly composite of the product shall be distributed ▪ A 10-day composite of the product shall be distributed ▪ A daily product should be distributed (especially for rivers) 
+Lakes area: 
+- Target = 1 km x 1 km 
+
+Rivers width:  - Threshold = 500 m - Target = 100 m 
+
+A monthly composite of the product shall be distributed 
+A 10-day composite of the product shall be distributed 
+A daily product should be distributed (especially for rivers) 
+
 Accuracy: 
 15 to 20 cm for high water  
 10 to 15 cm for low water (highest and lowest third in the levels in the timeseries) 
