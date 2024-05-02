@@ -109,6 +109,11 @@ https://sentinel.esa.int/web/success-stories/-/assuring-quality-for-copernicus-s
 
 Copernicus Sentinel-3 was found to provide remarkably accurate measurements, with a root mean square error of only 5 cm for the latest Sentinel-3 [hydrology data products](https://sentinels.copernicus.eu/web/sentinel/-/copernicus-sentinel-3-stm-land-thematic-products-operationa-release-of-pilot-data-set/1.6).
 
+[WatAspace](https://business.esa.int/news/harnessing-space-technology-to-manage-water-levels-remote-areas)
+
+The project uses satellite data (sentinel 3, 2 and 1) to estimate water levels. WatAspace technology uses three different sets of satellite data to create a unique picture of the status of a waterbody: radar altimeters provide a direct measurement of water level in rivers or reservoirs, optical sensors provide multi-band images containing different information about the water extent and shape of the water body, and Synthetic Aperture Radars provide images in which water bodies can be easily identified in dry areas. 
+
+
 Papers:
 
 - [Examining the performance of the Sentinel-3 coastal altimetry in the Baltic Sea using a regional high-resolution geoid model](https://ieeexplore.ieee.org/abstract/document/8453692/)
@@ -129,7 +134,12 @@ Satellite images from different sensors (Sentinel-1, 2 and 3) have been used in 
 
 WatAspace technology uses three different sets of satellite data to create a unique picture of the status of a waterbody: radar altimeters provide a direct measurement of water level in rivers or reservoirs, optical sensors provide multi-band images containing different information about the water extent and shape of the water body, and Synthetic Aperture Radars provide images in which water bodies can be easily identified in dry areas. 
 
-(https://waterjade.com/en/homepage/)
+[Waterjade](https://waterjade.com/en/homepage/)
+
+Waterjade Analytics is a decision support system for forecasting water in the environment and subsequent water supply planning.
+
+[Tenevia](https://www.tenevia.com/en/)
+monitor water levels to mitigate the threat of flood.
 
 
 Sentinel 6
@@ -372,6 +382,19 @@ These products are more useful for characterizing the vegetation previous, durin
 [Tree Cover Density 2018 (raster 10 m and 100 m), Europe, 3-yearly](https://land.copernicus.eu/en/products/high-resolution-layer-tree-cover-density/tree-cover-density-2018): Provides at pan-European level in the spatial resolution of 10 m and 100 m the level of tree cover density in a range from 0% to 100% for the 2018 reference year. Sentinel-2A/2B.
 
 [Small Woody Features 2018 (vector/raster 5 m and 100 m), Europe, 3-yearly](https://land.copernicus.eu/en/products/high-resolution-layer-small-woody-features/small-woody-features-2018): Provides at pan-European level information on information on linear structures such as hedgerows, as well as patches of woody features for the 2018 reference year. The data are available in vector format and as 5 m and aggregated 100 m raster files. Sensor: Pleiades 1A/1B, SuperView-1, KOMPSAT-3/3A, PlanetScope.
+
+[Global map of tree canopy height at a 1-meter resolution](https://sustainability.fb.com/blog/2024/04/22/using-artificial-intelligence-to-map-the-earths-forests/)
+
+- For mapping biodiveristy and forest carbon.
+
+[Review of the product](https://www.earthblox.io/blog/earth-blox-dataset-review-meta-global-canopy-height-1m?utm_source=substack&utm_medium=email)
+
+Meta and World Resources Institute are launching a global map of tree canopy height at a 1-meter resolution, allowing the detection of single trees at a global scale. In an effort to advance open source forest monitoring, all canopy height data and artificial intelligence models are free and publicly available.
+
+Available in GEE: ee.ImageCollection("projects/meta-forest-monitoring-okw37/assets/CanopyHeight")
+
+[Asociated paper of the product](https://www.sciencedirect.com/science/article/pii/S003442572300439X)
+
 
 Papers:
 
