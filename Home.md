@@ -191,8 +191,19 @@ Papers:
 ****
 ### Soil Moisture
 ****
+Applications:
 
-The [ Copernicus Land Monitoring Service](https://land.copernicus.eu/en/products/soil-moisture) provides this Surface Soil Moisture product over Europe, with 1 km resolution, for the period from 2014 to present. Sentinel-1 C-SAR. Also the Soil Water Index products over Europe, with 1 km resolution, based on Surface Soil Moisture from Sentinel-1 C-band SAR and EUMETSAT H SAF Metop ASCAT surface soil moisture, for the period from 2015 to present. At a global scale it is provided with 0.1 degree or 12.5 km resolution, based on the same Metop ASCAT soil moisture observations, for the period from 2007 to present.
+- This variable is related to the content of water in the soil and with underground water.
+
+Products:
+
+[Copernicus Land Monitoring Service](https://land.copernicus.eu/en/products/soil-moisture) 
+
+It provides a Surface Soil Moisture product over Europe, with 1 km resolution, for the period from 2014 to present. It uses Sentinel-1 C-SAR. 
+
+Also the Soil Water Index products over Europe, with 1 km resolution, based on Surface Soil Moisture from Sentinel-1 C-band SAR and EUMETSAT H SAF Metop ASCAT surface soil moisture, for the period from 2015 to present. 
+
+At a global scale it is provided with 0.1 degree or 12.5 km resolution, based on the same Metop ASCAT soil moisture observations, for the period from 2007 to present.
 
 [Surface Soil Moisture 2014-present (raster 1 km), Europe, daily – version 1](https://land.copernicus.eu/en/products/soil-moisture/daily-surface-soil-moisture-v1.0)
 
@@ -230,8 +241,12 @@ Companies:
 ### Evaporation and evapotranspiration
 ****
 
-Evaporation it can be useful to monitor ponds or storage ponds in the mine.
-Evapotraspiration can be used as an indirect proxy of water content in the ground or underground.
+Applications:
+
+- Evaporation can be useful to monitor ponds or storage ponds in the mine.
+- It can be used as an indirect proxy of water content in the ground or underground.
+
+Products:
 
 [ERA5-Land hourly data from 1950 to present](https://cds.climate.copernicus.eu/cdsapp#!/dataset/reanalysis-era5-land?tab=overview)
 
@@ -252,6 +267,10 @@ The ESA’s [Sentinels for Evapotranspiration project](https://www.esa-sen4et.or
 ****
 ### Groundwater Monitoring
 ****
+
+Direct underwater monitoring would be desirable but currently is still more complicated than monitoring it indirectly with the previous variables.
+
+Papers:
 
 [Remote Sensing of Groundwater: Current Capabilities and Future Directions](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2022WR032219)
 
@@ -298,7 +317,11 @@ Variables availables:
 ### Land Surface Temperature 
 ***
 
+Applications:
+
 This variable can be used for many applications in the mining related sector. It is associated to soil type and soil moisture, especially if we use amplitude (day pass - night pass). It is also associated to land cover change and disturbance, to the detection of exposed soil, etc.
+
+Products:
 
 [Land Surface Temperature 2010-2021 (raster 5 km), global, hourly – version 1](https://land.copernicus.eu/en/products/temperature-and-reflectance/hourly-land-surface-temperature-global-v1-0-5km): Provides hourly land surface temperature from geostationary sensors observations. The data are available at global scale in the spatial resolution of about 5km and covers the period from July 2010 to January 2021. Imagers on-board geostationary satellites.
 
@@ -363,8 +386,6 @@ LST, classification, NDVI
 ***
 ### Soil attributes
 ***
-
-Review of the use of remote sensing for mapping soil properties and characteristics
 [The use of remote sensing in soil and terrain mapping—A review](https://www.sciencedirect.com/science/article/pii/S0016706110003976?casa_token=g5D0apw_LvgAAAAA:BHyMdXItM62COY7GQaEjrI4jlGKcKv6niXZ7LdCaa_wAOTY6oTj1BZAh86If2PVZPv4F1N6u-H0)
 
 Carbonate: Remote sensing Calcite index. Yoshiki et al. (2002)
@@ -494,7 +515,9 @@ Since 6 August 2019: 7.0 x 5.5 Km (across x along track).
 Web Access to visualize data:
 
 [Copernicus Sentinel-5P Mapping Portal](https://maps.s5p-pal.com/no2-tropospheric/)
+
 [EO Browser](http://apps.sentinel-hub.com/eo-browser/)
+
 [Dataspace Copernicus](https://dataspace.copernicus.eu/browser/)
 
 Papers:
@@ -503,7 +526,7 @@ Papers:
 - [Big geospatial data analysis for Canada’s Air Pollutant Emissions Inventory (APEI): using google earth engine to estimate particulate matter from exposed mine disturbance areas](https://doi.org/10.1080/15481603.2019.1695407)
 - [Understanding the potential of Sentinel-2 for monitoring methane point emissions](https://amt.copernicus.org/articles/16/89/2023/amt-16-89-2023.pdf)
 
-Copernicus Atmospheric Monitoring Service:
+[Copernicus Atmospheric Monitoring Service](https://atmosphere.copernicus.eu/)
 
 For visualization of maps:
 
