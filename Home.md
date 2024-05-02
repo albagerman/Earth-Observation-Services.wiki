@@ -475,56 +475,37 @@ Companies:
 
 Applications:
 
-- Emissions monitoring.
-
-Applications:
-emissions monitoring
-
-particulate matter from “exposed mine disturbance areas,” which includes mine tailings, tailings ponds, and waste rock.
-methane emissions observatory to monitor oil and gas emissions
-Coal mining
-https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/Methane_detected_over_Poland_s_coal_mines
-
-satellite datasets allow estimation of cement industry major air pollutants such as particulate matter (PM), sulfur dioxide (SO2), nitrogen dioxide (NO2), carbon dioxide (CO2), and volatile organic compounds (VOCs) using regression models, artificial neural network-based models, machine learning models, and the tropospheric NO2 vertical column density (VCD) retrieval algorithm.
-
+- Emissions monitoring: 
+     - Particulate matter from exposed mine disturbance areas, which includes mine tailings, tailings ponds, and waste rock.
+     - Methane emissions from oil and gas production. 
+     - Methane emissions from coal mining.
 
 Products:
 
-https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-5p
+[Sentinel-5p](https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-5p)
 
 The primary goal of TROPOMI is to provide daily global observations of key atmospheric constituents related to monitoring and forecasting air quality, the ozone layer, and climate change.
-Level 2 data provide total columns of ozone, sulfur dioxide, nitrogen dioxide, carbon monoxide, formaldehyde, tropospheric columns of ozone, vertical profiles of ozone and cloud & aerosol information.
-Level 2 data has been available since April 2018. These measurements are used to improve air quality forecasts and monitor the concentrations of atmospheric constituents.
-Level-2 products are to be supplied within three hours after sensing. This 'near real-time' (NRT) service delivers products for ozone, sulphur dioxide, nitrogen dioxide, formaldehyde and carbon monoxide, vertical profiles of ozone as well as cloud/aerosol distributions.
-
-
-Sentinel-5/UVNS Level-2 products | Parameter(s) 
-O3 | Ozone (O3) total column, tropospheric column, stratospheric vertical profile 
-NO2 | Nitrogen dioxide (NO2) total column, tropospheric column 
-SO2 | Sulfur dioxide (SO2) total column, layer height (TBC) 
-HCHO | Formaldehyde (HCHO) total column 
-CHOCHO | Glyoxal (CHOCHO) total column 
-CH4 | Methane (CH4) total column 
-CO | Carbon monoxide (CO) total column 
-Aerosol | Aerosol UV absorption index, layer height, optical depth (TBC) 
-UV | UV spectrally resolved irradiance at surface, UV index 
-                                  
+Level 2 data provide total columns of **ozone, sulfur dioxide, nitrogen dioxide, carbon monoxide, formaldehyde, tropospheric columns of ozone, vertical profiles of ozone and cloud & aerosol information**. The data has been available since April 2018. These measurements are used to improve air quality forecasts and monitor the concentrations of atmospheric constituents. The products are to be supplied within three hours after sensing.    
+Also there availables products for **Glyoxal, Methane, UV index**.                            
 Measurements are provided in parts per billion (ppb) with a spatial resolution of 7 km x 3.5 km.
-
-Spatial resolution: 7.0 x 7.0 Km (across x along track), at beginning of mission
-7.0 x 5.5 Km (across x along track), since 6 August 2019
+Spatial resolution at beginning of mission: 7.0 x 7.0 Km (across x along track).
+Since 6 August 2019: 7.0 x 5.5 Km (across x along track).
 
 Web Access to visualize data:
 
 [Copernicus Sentinel-5P Mapping Portal](https://maps.s5p-pal.com/no2-tropospheric/)
 [EO Browser](http://apps.sentinel-hub.com/eo-browser/)
-https://dataspace.copernicus.eu/browser/
+[Dataspace Copernicus](https://dataspace.copernicus.eu/browser/)
+
 Papers:
 
 - [Daily detection and quantification of methane leaks using Sentinel-3: a tiered satellite observation approach with Sentinel-2 and Sentinel-5p](https://www.sciencedirect.com/science/article/pii/S0034425723002675)
 - [Big geospatial data analysis for Canada’s Air Pollutant Emissions Inventory (APEI): using google earth engine to estimate particulate matter from exposed mine disturbance areas](https://doi.org/10.1080/15481603.2019.1695407)
+- [Understanding the potential of Sentinel-2 for monitoring methane point emissions](https://amt.copernicus.org/articles/16/89/2023/amt-16-89-2023.pdf)
 
-CAMS
+Copernicus Atmospheric Monitoring Service:
+
+For visualization of maps:
 
 [European air quality hourly forecast of regulated air pollutants](https://atmosphere.copernicus.eu/charts/packages/cams_air_quality/products/europe-air-quality-forecast-regulated?base_time=202404150000&layer_name=composition_europe_pm10_forecast_surface&level=key_0&originating_centre=85_2&projection=opencharts_europe&valid_time=202404150000)
 
