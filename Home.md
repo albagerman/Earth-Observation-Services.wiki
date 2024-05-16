@@ -400,6 +400,10 @@ Papers:
 
 - [Analysis of Post-Mining Vegetation Development Using Remote Sensing and Spatial Regression Approach: A Case Study of Former Babina Mine (Western Poland)](https://doi.org/10.3390/rs15030719): The research was carried out in an area of the former opencast and underground lignite mine, located in Western Poland, using Landsat TM/ETM+/OLI derived vegetation indices (NDVI, NDII, MTVI2) and GIS-based spatial regression. The results indicate a general improvement in flora condition, especially in the vicinity of post-mining waste heaps and former opencast excavations, with the exception of the northwestern part of the former mining field where the values of all of the analyzed vegetation indices have decreased.
 
+Companies:
+
+- [TerraEye] (https://terraeye.co/case-studies-form/satellite-driven-biodiversity-monitoring): By monitoring biodiversity and vegetation health, TerraEye ensures that mining and drilling activities comply with environmental regulations, thus avoiding potential fines and legal complications.
+
 ***
 ### Exposed rock detection
 ***
@@ -446,14 +450,18 @@ Companies:
 - https://www.stcorp.nl/terravisie-space-surveillance : Monitor soil displacement. They do Material Determination
 The system differentiates materials based on colour, texture, structure, and moisture content, enhancing the ability to identify and address environmental crimes. 
 
+- [TheiaX](https://www.theiax.de/): mineralogical information. raw material discovery and characterization.
+
 ***
-### Soil erosion
+### Soil erosion. Landslides
 ***
 
 soil erosion. slopes (DEM)
 Is there a high potential for erosion and sedimentation, such as excavated slopes, soil stockpiles or constructed facilities within the floodplain?
 
+Companies:
 
+- [TerraEye](https://terraeye.co/): ability to detect changes in vegetation and ground displacement can act as an early warning system for potential landslides, water encroachments, or other environmental hazards, ensuring the safety of operations and infrastructure.
 
 ***
 ### Soil contamination
@@ -524,10 +532,11 @@ The actual accuracy for interferometric deformation series is usually not better
 
 Companies:
 
-- https://descarteslabs.com/products/deformation : Detect anomalous movement at critical infrastructure.
-- https://www.live-eo.com/solution/surface-scout-monitoring: Mitigating the threat of third-party interference, a leading cause of pipeline failures.
-- http://dares.tech/ :  ground displacement measurements and maps based on InSAR satellite monitoring. 
-- https://www.eftas.de/en/application-domains.php#section:energymining : Soil moving monitoring using globally available radar data from various sensors is one of our core competencies in this area.
+- [Descartes labs](https://descarteslabs.com/products/deformation): Detect anomalous movement at critical infrastructure.
+- [Live-EO](https://www.live-eo.com/solution/surface-scout-monitoring): Mitigating the threat of third-party interference, a leading cause of pipeline failures.
+- [DARES](http://dares.tech/):  ground displacement measurements and maps based on InSAR satellite monitoring. 
+- [EFTAS](https://www.eftas.de/en/application-domains.php#section:energymining): Soil moving monitoring using globally available radar data from various sensors is one of our core competencies in this area.
+- [tre ALTAMIRA](https://site.tre-altamira.com/industry/mining/): ground motion monitoring. Tailing dams stability.
 
 ## AIR
 
