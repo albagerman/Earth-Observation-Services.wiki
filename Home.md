@@ -63,7 +63,7 @@ Only water bodies located along the satellite's ground tracks can be monitored, 
 
 Lake time series quality is also assessed using both absolute (comparisons within the product) and relative (comparison to other satellite and in situ products) validation metrics. Correlation coefficients with both external altimetry datasets are very high (>0.9 most of the time). The RMS is of the order of 10-20 cm for most lakes. We nevertheless point out that absolute reference can be questioned on some lakes either in the C-GLOPS or the comparison datasets. Comparisons to In-Situ datasets present very high correlation coefficients (> 0.9) and u-RMSE with a median value of 13cm over 69 altimetric / in-situ timeseries comparisons.
 
-https://land.copernicus.eu/en/technical-library/product-user-manual-near-real-time-water-level-lakes-and-rivers-v2.0/@@download/file
+(https://land.copernicus.eu/en/technical-library/product-user-manual-near-real-time-water-level-lakes-and-rivers-v2.0/@@download/file)
 
 Lakes area: 
 - Target = 1 km x 1 km 
