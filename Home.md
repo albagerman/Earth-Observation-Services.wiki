@@ -441,12 +441,19 @@ Bare Soil Composite Image Related to Soil and Geology
 The variations in the BSCI are represented by the false color composition (R-TM5, G-TM4, B-TM3) (Figure 7), and are mostly related to clay proportions, soil color, and mineralogy (e.g., oxides, kaolinite, and quartz). The RGB values vary from 0 to 255, whereby low values (low reflectance) generate darker
 colors that indicate higher amounts of clay and oxides. Lighter shades indicate sandy soils, which have higher reflectance due to lower clay and iron oxide content. Clearly, the BSCI variations represented by false color compositions are extremely important because they enable quick assessment of soil texture and mineral distribution across the study site.
 
+Companies:
+
+- https://www.stcorp.nl/terravisie-space-surveillance : Monitor soil displacement. They do Material Determination
+The system differentiates materials based on colour, texture, structure, and moisture content, enhancing the ability to identify and address environmental crimes. 
+
 ***
 ### Soil erosion
 ***
 
 soil erosion. slopes (DEM)
 Is there a high potential for erosion and sedimentation, such as excavated slopes, soil stockpiles or constructed facilities within the floodplain?
+
+
 
 ***
 ### Soil contamination
@@ -475,6 +482,11 @@ Based on the analysis of the spectral features of the vegetation spectrums in th
 ***
 ### Soil stability (LiDAR)
 ***
+
+Companies:
+
+- https://skygeo.com/mining/ Mining stability monitoring, 
+Tailings Dam Stability
 
 
 ***
@@ -512,8 +524,10 @@ The actual accuracy for interferometric deformation series is usually not better
 
 Companies:
 
-- https://descarteslabs.com/products/deformation
-- https://www.live-eo.com/solution/surface-scout-monitoring
+- https://descarteslabs.com/products/deformation : Detect anomalous movement at critical infrastructure.
+- https://www.live-eo.com/solution/surface-scout-monitoring: Mitigating the threat of third-party interference, a leading cause of pipeline failures.
+- http://dares.tech/ :  ground displacement measurements and maps based on InSAR satellite monitoring. 
+- https://www.eftas.de/en/application-domains.php#section:energymining : Soil moving monitoring using globally available radar data from various sensors is one of our core competencies in this area.
 
 ## AIR
 
@@ -562,4 +576,7 @@ For visualization of maps:
 - Carbon monoxide
 - Sulphur dioxide
 
+Companies:
 
+- https://www.stcorp.nl/environment-sustainability Emission monitoring for industries
+- https://terraeye.co/case-studies-form/revolution-in-ghg-management-and-sustainability : TerraEye provides accurate localization and quantification of GHG emissions using hyperspectral imagery, enabling businesses to pinpoint emission sources.
