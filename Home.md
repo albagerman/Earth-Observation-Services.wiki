@@ -453,17 +453,6 @@ The system differentiates materials based on colour, texture, structure, and moi
 - [TheiaX](https://www.theiax.de/): mineralogical information. raw material discovery and characterization.
 
 ***
-### Soil erosion. Landslides
-***
-
-soil erosion. slopes (DEM)
-Is there a high potential for erosion and sedimentation, such as excavated slopes, soil stockpiles or constructed facilities within the floodplain?
-
-Companies:
-
-- [TerraEye](https://terraeye.co/): ability to detect changes in vegetation and ground displacement can act as an early warning system for potential landslides, water encroachments, or other environmental hazards, ensuring the safety of operations and infrastructure.
-
-***
 ### Soil contamination
 ***
 
@@ -495,6 +484,20 @@ Companies:
 
 - https://skygeo.com/mining/ Mining stability monitoring, 
 Tailings Dam Stability
+
+***
+### Soil erosion. Landslides
+***
+
+soil erosion. slopes (DEM)
+Is there a high potential for erosion and sedimentation, such as excavated slopes, soil stockpiles or constructed facilities within the floodplain?
+
+Companies:
+
+- [TerraEye](https://terraeye.co/): ability to detect changes in vegetation and ground displacement can act as an early warning system for potential landslides, water encroachments, or other environmental hazards, ensuring the safety of operations and infrastructure.
+
+- [Titan4](https://www.titan4.it/): utilizes satellite data by integrating it with other sensors and information to monitor the health of infrastructures. Titan4 enabling customers to predict potential failures, mitigate geological hazards, and reduce maintenance costs effectively.
+With the Titan4 platform, users can assess and monitor public and private infrastructures, land stability, structural deformations, seismic areas, and more. Our automatic InSAR data processing tool delivers near real-time results at a millimeter scale, complemented by data fusion features, visual and historical reports, trend analysis, and critical deformation alerts.
 
 
 ***
