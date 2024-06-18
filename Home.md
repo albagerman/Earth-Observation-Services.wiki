@@ -588,6 +588,11 @@ For visualization of maps:
 - Carbon monoxide
 - Sulphur dioxide
 
+Global:
+[cams-global-atmospheric-composition-forecasts](https://www.copernicus.eu/en/access-data/copernicus-services-catalogue/cams-global-atmospheric-composition-forecasts)
+
+CAMS produces global forecasts for atmospheric composition twice a day. The forecasts consist of more than 50 chemical species (e.g. ozone, nitrogen dioxide, carbon monoxide) and seven different types of aerosol (desert dust, sea salt, organic matter, black carbon, sulphate, nitrate and ammonium aerosol). In addition, several meteorological variables are available as well.
+
 Companies:
 
 - https://www.stcorp.nl/environment-sustainability Emission monitoring for industries
