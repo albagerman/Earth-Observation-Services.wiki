@@ -574,6 +574,8 @@ Papers:
 - [Daily detection and quantification of methane leaks using Sentinel-3: a tiered satellite observation approach with Sentinel-2 and Sentinel-5p](https://www.sciencedirect.com/science/article/pii/S0034425723002675)
 - [Big geospatial data analysis for Canada’s Air Pollutant Emissions Inventory (APEI): using google earth engine to estimate particulate matter from exposed mine disturbance areas](https://doi.org/10.1080/15481603.2019.1695407)
 - [Understanding the potential of Sentinel-2 for monitoring methane point emissions](https://amt.copernicus.org/articles/16/89/2023/amt-16-89-2023.pdf)
+- [Quantifying dust loading on mangroves using hyperspectral techniques](https://ieeexplore.ieee.org/document/976136)
+- Elsy: iron bearing minerals can be well captured with Sentinel-2. 
 
 [Copernicus Atmospheric Monitoring Service](https://atmosphere.copernicus.eu/)
 
