@@ -595,6 +595,10 @@ Global:
 
 CAMS produces global forecasts for atmospheric composition twice a day. The forecasts consist of more than 50 chemical species (e.g. ozone, nitrogen dioxide, carbon monoxide) and seven different types of aerosol (desert dust, sea salt, organic matter, black carbon, sulphate, nitrate and ammonium aerosol). In addition, several meteorological variables are available as well.
 
+Horizontal coverage: Global
+Horizontal resolution: 0.4°x0.4° (44km aprox.)
+
+
 Companies:
 
 - https://www.stcorp.nl/environment-sustainability Emission monitoring for industries
